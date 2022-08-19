@@ -9,3 +9,7 @@
 * Pseudo Classes on the MDN: https://developer.mozilla.org/en-US/docs/Web/CSS/Pseudo-classes
 
 * Dive deeper into Pseudo Elements: https://developer.mozilla.org/en-US/docs/Web/CSS/Pseudo-elements
+
+Web Safe Fonts: https://www.cssfontstack.com/
+Google Fonts: https://fonts.google.com/
+The "line-height" property: https://developer.mozilla.org/en-US/docs/Web/CSS/line-height
